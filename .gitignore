@@ -1,0 +1,8 @@
+build/
+dist/
+cert/
+*.pem
+*.key
+*.sis
+demo/
+__pycache__/
