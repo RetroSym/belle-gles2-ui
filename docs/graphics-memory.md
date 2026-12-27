@@ -17,6 +17,13 @@ file plays when more is free, and the free RAM says nothing about it (274 MB wer
 
 With 48 covers kept the app held 15.2 MB and 360p failed. With 20 it held 10.7 MB and the same video played.
 
+## It can fill up over time
+
+These numbers were taken when the phone had been on for about 23 hours. After a restart 41 MB was in use
+instead of 117 MB, and videos were ready in about 0.7 s instead of 2 to 2.5 s. What fills the memory is
+not known. Starting RetroTube, playing a 360p video and ending it four times left nothing behind
+(48.7 MB in use before each video). So on -12017, restart the phone first.
+
 ## Asking for the numbers
 
 `EGL_NOK_resource_profiling2` gives the total, the used amount and the share of each process:
