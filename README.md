@@ -47,6 +47,8 @@ gl->End();      // swaps; waits for the screen, so it is also the frame clock
 - The S60 3.2 SDK has no GLES 2 files. `build.sh` takes the headers and `.dso` files from the Belle SDK and
   adds them under new names. Nothing in the 3.2 SDK is replaced.
 
+See also [graphics memory and error -12017](docs/graphics-memory.md): what covers, surfaces and the video decoder take on a Nokia 808, and how to measure it.
+
 ## Build
 
 You need the [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain) and the Belle SDK
